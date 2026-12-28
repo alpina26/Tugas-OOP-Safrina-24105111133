@@ -1,0 +1,159 @@
+================================================================
+       SISTEM INFORMASI PERPUSTAKAAN - TUGAS PRAKTIKUM OOP      
+        Nama: Safrina | NIM: 24105111133 | Bahasa: Python       
+================================================================
+ Selamat datang di Perpustakaan Kampus!
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> DAFTAR BUKU
+  - [Fiksi] [B001] Laskar Pelangi | Penulis: Andrea Hirata | Fiksi - Genre: Drama | Stok: 3
+  - [Fiksi] [B002] Bumi Manusia | Penulis: Pramoedya Ananta Toer | Fiksi - Genre: Sejarah | Stok: 2
+  - [Non-Fiksi] [B003] Pemrograman Python untuk Pemula | Penulis: Safrina | Non-Fiksi - Subjek: Pemrograman | Stok: 4
+  - [Non-Fiksi] [B004] Fisika Dasar Jilid 1 | Penulis: Resnick & Halliday | Non-Fiksi - Subjek: Fisika | Stok: 2
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> DAFTAR ANGGOTA
+  - A001 | Safrina | Mahasiswa | NIM: 24105111133 | Jurusan: Informatika | Meminjam: 0/3 | Denda Rp500/hari
+  - A002 | Siti Aminah | Umum | Pekerjaan: Guru SMA | Meminjam: 0/1 | Denda Rp2.000/hari
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> PINJAM BUKU
+ Nomor anggota:  Kode buku:  Lama pinjam (hari, default 7):   [OK] Peminjaman P001 tercatat.
+       P001 | Buku: Laskar Pelangi | Anggota: Safrina | Pinjam: 2026-12-28 | Tempo: 2027-01-04 | MASIH DIPINJAM
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> PINJAM BUKU
+ Nomor anggota:  Kode buku:  Lama pinjam (hari, default 7):   [OK] Peminjaman P002 tercatat.
+       P002 | Buku: Bumi Manusia | Anggota: Siti Aminah | Pinjam: 2026-12-28 | Tempo: 2027-01-04 | MASIH DIPINJAM
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> DAFTAR PEMINJAMAN AKTIF
+  - P001 | Buku: Laskar Pelangi | Anggota: Safrina | Pinjam: 2026-12-28 | Tempo: 2027-01-04 | MASIH DIPINJAM
+  - P002 | Buku: Bumi Manusia | Anggota: Siti Aminah | Pinjam: 2026-12-28 | Tempo: 2027-01-04 | MASIH DIPINJAM
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> KEMBALIKAN BUKU
+ ID peminjaman (mis. P001):  Telat berapa hari?:   [OK] Buku dikembalikan. P001 | Buku: Laskar Pelangi | Anggota: Safrina | Pinjam: 2026-12-28 | Tempo: 2027-01-04 | DIKEMBALIKAN | Telat: 3 hari | Denda: Rp1.500
+       Denda yang harus dibayar: Rp1.500
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> DAFTAR PEMINJAMAN AKTIF
+  - P002 | Buku: Bumi Manusia | Anggota: Siti Aminah | Pinjam: 2026-12-28 | Tempo: 2027-01-04 | MASIH DIPINJAM
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+>> DAFTAR BUKU
+  - [Fiksi] [B001] Laskar Pelangi | Penulis: Andrea Hirata | Fiksi - Genre: Drama | Stok: 3
+  - [Fiksi] [B002] Bumi Manusia | Penulis: Pramoedya Ananta Toer | Fiksi - Genre: Sejarah | Stok: 1
+  - [Non-Fiksi] [B003] Pemrograman Python untuk Pemula | Penulis: Safrina | Non-Fiksi - Subjek: Pemrograman | Stok: 4
+  - [Non-Fiksi] [B004] Fisika Dasar Jilid 1 | Penulis: Resnick & Halliday | Non-Fiksi - Subjek: Fisika | Stok: 2
+
+----------------------------------------
+ MENU UTAMA
+----------------------------------------
+ 1. Daftar Buku
+ 2. Daftar Anggota
+ 3. Tambah Buku
+ 4. Tambah Anggota
+ 5. Pinjam Buku
+ 6. Kembalikan Buku
+ 7. Daftar Peminjaman Aktif
+ 0. Keluar
+----------------------------------------
+ Pilih menu [0-7]: 
+ Terima kasih telah menggunakan sistem perpustakaan!
